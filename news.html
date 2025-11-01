@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News Today</title>
+    <link rel="stylesheet" href="new_script.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="index.html">Your Stocks</a></li>
+        <li><a href="information_search.html">Learn</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+      <h1>Latest Business News</h1>
+    </header>
+
+    <!-- Main Content Section -->
+    <div class="content-container">
+      <!-- News Section -->
+      <section class="news">
+        <h2>Top Headlines</h2>
+        <div id="news-list">
+          <p>Loading news...</p>
+        </div>
+      </section>
+
+      <!-- Stock Section -->
+      <section class="stocks">
+        <h2>Top 5 Stocks</h2>
+        <table id="stock-table">
+          <thead>
+            <tr>
+              <th>Stock</th>
+              <th>Price (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="2">Loading...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <script src="news_script.js"></script>
+  </body>
+</html>

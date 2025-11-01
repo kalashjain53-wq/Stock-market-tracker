@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stock Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="index.html">Your Stocks</a></li>
+        <li><a href="information_search.html">Learn</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1>📊 Stock Tracker</h1>
+
+      <!-- Form -->
+      <form id="stock-form">
+        <input
+          type="text"
+          id="stock-symbol"
+          placeholder="Stock Symbol (BSE/NSE)"
+          required
+        />
+        <input type="number" id="quantity" placeholder="Quantity" required />
+        <input
+          type="number"
+          id="buy-price"
+          placeholder="Buy Price (₹)"
+          required
+        />
+        <button type="submit">➕ Add Stock</button>
+      </form>
+
+      <!-- Stock Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Qty</th>
+            <th>Buy Price (₹)</th>
+            <th>Invested (₹)</th>
+            <th>Current Price (₹)</th>
+            <th>Current Value (₹)</th>
+            <th>Day P&L (₹)</th>
+            <th>% Change</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="stock-list"></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3"><b>Total</b></td>
+            <td id="total-invested">₹0.00</td>
+            <td></td>
+            <td id="total-valuation">₹0.00</td>
+            <td></td>
+            <td id="total-percentage" class="profit">+0.00%</td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <!-- Historical Data Chart -->
+      <canvas id="stockChart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

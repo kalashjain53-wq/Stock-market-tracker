@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #141E30, #243B55);
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    backdrop-filter: blur(5px);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #00c3ff;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Search Box */
+#searchBox {
+    width: 80%;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: 0.3s;
+}
+
+#searchBox::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#searchBox:focus {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Result Box */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+
+/* Topic List */
+#topicList {
+    list-style: none;
+    padding: 0;
+}
+
+#topicList li {
+    margin: 10px 0;
+}
+
+#topicList a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #00c3ff;
+    transition: 0.3s;
+}
+
+#topicList a:hover {
+    color: #ffdb4d;
+    text-decoration: underline;
+}
+
+/* Read More Button */
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: #00c3ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffdb4d;
+    color: #141E30;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    #searchBox {
+        width: 95%;
+    }
+}

@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #141E30, #243B55);
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.logout-btn {
+  color: #ff6b6b !important;
+  font-weight: bold !important;
+}
+
+.logout-btn:hover {
+  text-decoration: underline !important;
+}
+
+.user-greeting {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header {
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+
+.stocks {
+  margin: 20px auto;
+  width: 80%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+th {
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+.profit {
+  color: #00ff00;
+}
+
+.loss {
+  color: #ff4d4d;
+}
+
+.news {
+  margin: 20px auto;
+  width: 80%;
+}
+
+.news h2 {
+  font-size: 1.8rem;
+}
+
+#news-list {
+  text-align: left;
+}
+
+.news-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.news-item a {
+  color: #00c3ff;
+  text-decoration: none;
+}
+
+.news-item a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Topics</title>
+    <link rel="stylesheet" href="information_search.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="index.html">Your Stocks</a></li>
+        <li><a href="login.html">Learn</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1>Search for a Topic</h1>
+      <input
+        type="text"
+        id="searchBox"
+        placeholder="Type a topic..."
+        onkeyup="searchTopic()"
+      />
+
+      <div id="result">
+        <!-- Default: Stock Market Info -->
+        <h2>What is Stock Market?</h2>
+        <p>
+          The stock market refers to a marketplace where investors can buy and
+          sell shares of publicly traded companies. It serves as a platform that
+          facilitates capital raising for businesses and investment
+          opportunities for individuals.
+        </p>
+
+        <h3>Key Components:</h3>
+        <ul>
+          <li>
+            <b>Stock Exchanges:</b> Platforms like NYSE and NASDAQ where stocks
+            are traded.
+          </li>
+          <li>
+            <b>Bulls & Bears:</b> A bull market is when stock prices rise, and a
+            bear market is when they fall.
+          </li>
+          <li>
+            <b>Investors & Traders:</b> Long-term investors buy stocks for
+            growth, while traders look for short-term profits.
+          </li>
+        </ul>
+
+        <h3>Why Invest in Stocks?</h3>
+        <p>
+          Investing in the stock market can help grow wealth over time through
+          dividends and capital appreciation. However, it also involves risks,
+          including market volatility and economic fluctuations.
+        </p>
+      </div>
+
+      <h2>Available Topics</h2>
+      <ul id="topicList">
+        <li>
+          <a
+            href="info\Candlestick_Patterns_and_Chart_Reading.html"
+            onclick="loadTopic('info\Candlestick_Patterns_and_Chart_Reading.html')"
+            >Candlestick Patterns and Chart Reading</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/How_to_Build_a_Stock_Portfolio.html"
+            onclick="loadTopic('info/How_to_Build_a_Stock_Portfolio.html')"
+            >How to Build a Stock Portfolio</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/Introduction to Mutual Funds and ETFs.html"
+            onclick="loadTopic('info/Introduction to Mutual Funds and ETFs.html')"
+            >Introduction to Mutual Funds and ETFs</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/Market Psychology and Investor Behavior.html"
+            onclick="loadTopic('info/Market Psychology and Investor Behavior.html')"
+            >Market Psychology and Investor Behavior</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/Moving Averages.html"
+            onclick="loadTopic('info/Moving Averages.html')"
+            >JavaScript Validation</a
+          >
+        </li>
+        <li>
+          <a href="info/orders.html" onclick="loadTopic('info/orders.html')"
+            >Orders</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/riskmanagement.html"
+            onclick="loadTopic('info/riskmanagement.html')"
+            >Riskmanagement</a
+          >
+        </li>
+        <li>
+          <a
+            href="info/SEBI and Stock Market Regulations.html"
+            onclick="loadTopic('info/SEBI and Stock Market Regulations.html')"
+            >SEBI and Stock Market Regulations</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <script src="information_search.js"></script>
+  </body>
+</html>
